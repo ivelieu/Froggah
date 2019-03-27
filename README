@@ -1,0 +1,42 @@
+Hello! 
+
+
+Darcy Morgan s3659847
+COSC1186/1187 Interactive 3D Graphics and Animation
+Assignment 1: Frogger 2D (Frogger part 1)
+
+
+File description
+-----
+
+main.c
+	driver, obviously. object init happens here also.
+
+main.h
+	declarations, preprocessor macros, required libraries. 
+
+frog.c
+	frog behaviour. 
+
+drawing.c
+	all drawing, except for the on screen display, is here. This includes frog drawing, which is an ellipse.
+
+collision.c
+	detecting collision for all objects with the frog. implementation can be reused elsewhere, though.
+
+osd.c
+	on screen display. code is largely reused from the week 3 tutorial (projectile motion).
+
+cars.c
+	special car and log behaviour. 
+
+object.c
+	object definitions.
+
+controls.c
+	user input using keyboardCB - details in file, matching assignment specifications
+
+
+
+
+
